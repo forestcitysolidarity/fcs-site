@@ -232,3 +232,11 @@ p { margin: 0 0 1em; }
 .recent-label { margin-top: 1.25rem; }
 .events--recent .event { opacity: 0.85; }
 .join .btn-row{margin-bottom:1.25rem}
+/* forms and quotes on the contact, join, map and fund pages */
+.fcs-form { display: grid; gap: 0.5rem; max-width: 560px; }
+.fcs-form label { font-weight: 700; margin-top: 0.5rem; }
+.fcs-form input[type=text], .fcs-form input[type=email], .fcs-form select, .fcs-form textarea { font: inherit; padding: 0.6rem 0.7rem; border: 2px solid var(--line); border-radius: var(--radius); background: transparent; color: inherit; width: 100%; box-sizing: border-box; }
+.fcs-form .btn { justify-self: start; margin-top: 0.75rem; }
+blockquote { margin: 1rem 0; padding: 0.25rem 0 0.25rem 1rem; border-left: 4px solid var(--accent-text); color: inherit; }
+.section ol, .section ul { padding-left: 1.25rem; }
+.section li { margin-bottom: 0.5rem; }
