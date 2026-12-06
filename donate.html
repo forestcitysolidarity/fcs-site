@@ -31,7 +31,6 @@
         <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="events.html">Events</a></li>
-        <li><a href="get-involved.html">Get involved</a></li>
         <li><a href="fund.html">Solidarity fund</a></li>
         <li><a href="map.html">Solidarity map</a></li>
         <li><a href="constitution.html">Constitution</a></li>
@@ -46,22 +45,21 @@
     <div class="container narrow">
       <div id="thank-you-msg" class="notice notice--ok" hidden>
         <h2>Thank you for your donation!</h2>
-        <p>Your support keeps mutual aid and organizing going in London. Stripe will email you a payment receipt. Solidarity forever.</p>
+        <p>Your generosity powers mutual aid, direct action, and community defence in London. We'll send a receipt to your email. Solidarity forever.</p>
       </div>
       <div id="cancelled-msg" class="notice notice--warn" hidden>
         <h2>Donation cancelled</h2>
-        <p>No worries, nothing was charged. You can try again whenever you're ready.</p>
+        <p>No worries — your donation wasn't processed. You can try again whenever you're ready.</p>
       </div>
       <header class="page-head">
-        <p class="kicker">Donate</p>
-        <h1>Fund the fight</h1>
-        <p>Your donation funds mutual aid, direct action and community organizing in London, Ontario.</p>
+        <h1>Fund the Fight</h1>
+        <p>Your donation funds mutual aid, direct action, and community defence in London, Ontario. Every dollar goes directly to supporting our community.</p>
       </header>
 
       <section class="section" aria-labelledby="give-title">
         <h2 id="give-title" class="visually-hidden">Choose an amount</h2>
         <div class="freq" role="group" aria-label="How often">
-          <button type="button" data-frequency="one-time" aria-pressed="true">One-time</button>
+          <button type="button" data-frequency="one-time" aria-pressed="true">One-Time</button>
           <button type="button" data-frequency="monthly" aria-pressed="false">Monthly</button>
         </div>
         <div class="amounts" role="group" aria-label="Amount">
@@ -73,21 +71,21 @@
           <button type="button" data-amount="500" aria-pressed="false">$500<span>major impact</span></button>
         </div>
         <div class="custom">
-          <label for="custom-amount">Or enter an amount (CAD)</label>
-          <div class="custom__row"><span>$</span><input type="number" id="custom-amount" min="1" max="100000" step="1" inputmode="numeric" placeholder="0"></div>
+          <label for="custom-amount">Or enter a custom amount</label>
+          <div class="custom__row"><span>CAD $</span><input type="number" id="custom-amount" min="1" max="100000" step="1" inputmode="numeric" placeholder="0"></div>
           <p class="error-msg" id="error-msg" role="alert"></p>
         </div>
-        <button type="button" class="btn donate-submit" id="donate-btn">Donate $50 now</button>
-        <p class="muted small" style="margin-top:0.75rem">Secure payment through Stripe. Forest City Solidarity is not a registered charity, so donations are not tax-deductible.</p>
+        <button type="button" class="btn donate-submit" id="donate-btn">Donate $50 Now</button>
+        <p class="muted small" style="margin-top:0.75rem">Secure payment via Stripe. Tax receipts available upon request.</p>
       </section>
 
       <section class="section" aria-labelledby="funds-title">
-        <h2 id="funds-title">What your donation funds</h2>
+        <h2 id="funds-title">What Your Donation Funds</h2>
         <div class="cards">
-          <div class="panel"><h3>$10</h3><p>Supplies for a mutual aid delivery: food, hygiene kits or emergency supplies.</p></div>
-          <div class="panel"><h3>$25</h3><p>Picket signs, banners and flyers for an action or rally.</p></div>
-          <div class="panel"><h3>$50</h3><p>Venue costs and food for a community workshop or meeting.</p></div>
-          <div class="panel"><h3>$100</h3><p>Ongoing operations: communications and rapid response coordination.</p></div>
+          <div class="panel"><h3>$10</h3><p>Provides supplies for a mutual aid delivery — food, hygiene kits, or emergency supplies for someone in need.</p></div>
+          <div class="panel"><h3>$25</h3><p>Prints picket signs, banners, and flyers for a direct action or rally.</p></div>
+          <div class="panel"><h3>$50</h3><p>Covers venue costs and food for a community workshop or organizing meeting.</p></div>
+          <div class="panel"><h3>$100</h3><p>Helps sustain our ongoing operations — legal support, communications, and rapid response coordination.</p></div>
         </div>
       </section>
     </div>
@@ -112,7 +110,6 @@
           <h2>Pages</h2>
           <ul>
             <li><a href="events.html">Events</a></li>
-            <li><a href="get-involved.html">Get involved</a></li>
             <li><a href="donate.html">Donate</a></li>
             <li><a href="constitution.html">Constitution</a></li>
           </ul>
@@ -126,7 +123,7 @@
           </ul>
         </div>
       </div>
-      <p class="site-footer__fine">Forest City Solidarity is a volunteer group. We are not a registered charity.</p>
+      <p class="site-footer__fine">Built with solidarity. Forest City Solidarity is a volunteer group. We are not a registered charity.</p>
     </div>
   </footer>
   <script src="js/config.js"></script>
@@ -140,7 +137,7 @@
       var custom = document.getElementById('custom-amount');
       var btn = document.getElementById('donate-btn');
       var err = document.getElementById('error-msg');
-      function label() { btn.textContent = 'Donate $' + selected + (frequency === 'monthly' ? ' monthly' : ' now'); }
+      function label() { btn.textContent = 'Donate $' + selected + (frequency === 'monthly' ? ' Monthly' : ' Now'); }
       function showErr(m) { err.textContent = m; err.style.display = 'block'; }
       freqBtns.forEach(function (b) {
         b.addEventListener('click', function () {

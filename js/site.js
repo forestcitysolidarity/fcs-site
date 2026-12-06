@@ -138,7 +138,7 @@
     if (limit) list = list.slice(0, limit);
     var html = list.length
       ? '<div class="events">' + list.map(cardHTML).join('') + '</div>'
-      : '<p class="events-empty">No dates posted right now. <a href="get-involved.html#mailing-list">Join the mailing list</a> to hear about the next one.</p>';
+      : '<p class="events-empty">No dates posted right now. <a href="mailto:fcs-news-subscribe@lists.riseup.net?subject=subscribe">Join the mailing list</a> to hear about the next one.</p>';
     /* data-recent="2": when fewer than 2 upcoming, also show the most recent past events */
     var recent = parseInt(el.getAttribute('data-recent') || '0', 10);
     if (recent && list.length < recent) {
@@ -155,7 +155,6 @@
       var tbc = (e.status || '').toLowerCase() === 'tbc';
       return '<span class="strip__item">' + esc(fmt(d, { weekday: 'short', month: 'short', day: 'numeric' })) + ': ' + esc(e.title) + (tbc ? ' (details to come)' : '') + '</span>';
     });
-    items.push('<span class="strip__item"><a href="get-involved.html">Come to a meeting</a></span>');
     items.push('<span class="strip__item"><a href="map.html">Is your group on the solidarity map?</a></span>');
     items.push('<span class="strip__item"><a href="fund.html">Solidarity fund: coming in 2027</a></span>');
     var track = el.querySelector('.strip__track');
