@@ -27,6 +27,8 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/site-header.css">
+  <script>document.documentElement.classList.add('js');</script>
 
   <!-- Favicon -->
   <link rel="icon" href="favicon.ico" type="image/x-icon">
@@ -36,75 +38,26 @@
   <a href="#main" class="skip-link">Skip to main content</a>
 
   <!-- Header -->
-  <header class="header">
-    <div class="header__inner">
-      <a href="/" class="header__logo">
-        <img src="images/logo.png" alt="Forest City Solidarity logo" width="50" height="50">
-        <span class="header__logo-text">Forest City Solidarity</span>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="" width="40" height="40">
+        <span>Forest City Solidarity</span>
       </a>
-
-      <!-- Desktop Navigation -->
-      <nav class="nav" aria-label="Main navigation">
-        <ul class="nav__list">
-          <li><a href="/" class="nav__link">Home</a></li>
-          <li><a href="events.html" class="nav__link">Events</a></li>
-          <li><a href="farhi.html" class="nav__link nav__link--active">Fuck Farhi</a></li>
-          <li><a href="donate.html" class="nav__link">Donate</a></li>
-          <li><a href="https://fcs-qr.vercel.app" class="nav__link" target="_blank" rel="noopener noreferrer">QR</a></li>
-          <li><a href="constitution.html" class="nav__link">Constitution</a></li>
-          <li><a href="fund.html" class="nav__link">Solidarity fund</a></li>
-          <li><a href="map.html" class="nav__link">Solidarity map</a></li>
-          <li><a href="join.html" class="nav__link">Join us</a></li>
-          <li><a href="contact.html" class="nav__link">Contact</a></li>
+      <button class="nav-toggle" type="button" data-site-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="fund.html">Solidarity fund</a></li>
+        <li><a href="map.html">Solidarity map</a></li>
+        <li><a href="join.html">Join us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="constitution.html">Constitution</a></li>
+        <li><a href="donate.html" class="nav-donate">Donate</a></li>
         </ul>
-        <div class="nav__actions">
-          <button class="theme-toggle" data-theme-toggle aria-label="Switch to light mode">
-            <svg class="theme-toggle__moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
-            </svg>
-            <svg class="theme-toggle__sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
-            </svg>
-          </button>
-          <a href="/#join" class="btn btn--primary btn--small">Join</a>
-        </div>
       </nav>
-
-      <!-- Mobile Navigation Toggle -->
-      <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
-        <span class="nav-toggle__bar"></span>
-        <span class="nav-toggle__bar"></span>
-        <span class="nav-toggle__bar"></span>
-      </button>
     </div>
-
-    <!-- Mobile Navigation -->
-    <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile navigation">
-      <ul class="mobile-nav__list">
-        <li><a href="/" class="mobile-nav__link">Home</a></li>
-        <li><a href="events.html" class="mobile-nav__link">Events</a></li>
-        <li><a href="mayday.html" class="mobile-nav__link">May Day</a></li>
-        <li><a href="farhi.html" class="mobile-nav__link">Fuck Farhi</a></li>
-        <li><a href="donate.html" class="mobile-nav__link">Donate</a></li>
-        <li><a href="https://fcs-qr.vercel.app" class="mobile-nav__link" target="_blank" rel="noopener noreferrer">QR</a></li>
-        <li><a href="constitution.html" class="mobile-nav__link">Constitution</a></li>
-        <li><a href="fund.html" class="mobile-nav__link">Solidarity fund</a></li>
-        <li><a href="map.html" class="mobile-nav__link">Solidarity map</a></li>
-        <li><a href="join.html" class="mobile-nav__link">Join us</a></li>
-        <li><a href="contact.html" class="mobile-nav__link">Contact</a></li>
-      </ul>
-      <div class="mobile-nav__actions">
-        <button class="theme-toggle" data-theme-toggle aria-label="Switch to light mode">
-          <svg class="theme-toggle__moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
-          </svg>
-          <svg class="theme-toggle__sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
-          </svg>
-        </button>
-        <a href="/#join" class="btn btn--primary">Join</a>
-      </div>
-    </nav>
   </header>
 
   <!-- Main Content -->
@@ -295,6 +248,16 @@
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var t = document.querySelector('[data-site-nav-toggle]'), n = document.getElementById('site-nav');
+      if (t && n) t.addEventListener('click', function () {
+        var open = t.getAttribute('aria-expanded') === 'true';
+        t.setAttribute('aria-expanded', String(!open));
+        n.classList.toggle('is-open', !open);
+      });
+    })();
+  </script>
   <script>
     // Simple share function
     function shareGraphic(imageUrl) {
