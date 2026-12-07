@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Forest City Solidarity</title>
+  <meta name="description" content="Write to Forest City Solidarity: a form, our email address and our social media.">
+  <meta property="og:title" content="Contact">
+  <meta property="og:description" content="Write to Forest City Solidarity: a form, our email address and our social media.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://forestcitysolidarity.xyz/contact.html">
+  <meta property="og:image" content="https://forestcitysolidarity.xyz/images/logo.png">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Layout first, then the theme. Switch theme in css/theme.css -->
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/theme.css" id="theme-css">
+  <script src="js/theme-preview.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="" width="40" height="40">
+        <span>Forest City Solidarity</span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="fund.html">Solidarity fund</a></li>
+        <li><a href="map.html">Solidarity map</a></li>
+        <li><a href="join.html">Join us</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="constitution.html">Constitution</a></li>
+        <li><a href="donate.html" class="nav-donate">Donate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <div class="container narrow">
+      <header class="page-head">
+        <p class="kicker">Contact</p>
+        <h1>Get in touch</h1>
+        <p>Write to Forest City Solidarity. A member of the group reads every message.</p>
+      </header>
+      <div id="sent-msg" class="notice notice--ok" hidden><h2>Message sent</h2><p>Thanks. Someone will write back.</p></div>
+      <section class="section">
+        <form class="fcs-form" action="https://formsubmit.co/forestcitysolidarity@riseup.net" method="POST">
+          <input type="hidden" name="_subject" value="Message from the FCS website">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" id="next-url" value="https://forestcitysolidarity.xyz/contact.html?sent=1">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+          <label for="email">Your email, so we can reply</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+          <label for="topic">What is it about?</label>
+          <select id="topic" name="topic">
+            <option value="General">General question</option>
+            <option value="Joining FCS">Joining FCS</option>
+            <option value="Solidarity map">Solidarity map: add or fix a group</option>
+            <option value="Solidarity fund">Solidarity fund</option>
+            <option value="Events">An event we should know about</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+          <button type="submit" class="btn">Send message</button>
+        </form>
+        <p class="muted small" style="margin-top:1rem">This form sends your message to <a href="mailto:forestcitysolidarity@riseup.net">forestcitysolidarity@riseup.net</a> through a free form relay (FormSubmit). If you'd rather not use it, email us directly at that address.</p>
+      </section>
+      <section class="section">
+        <h2>Other ways to reach us</h2>
+        <ul>
+          <li>Email: <a href="mailto:forestcitysolidarity@riseup.net">forestcitysolidarity@riseup.net</a></li>
+          <li>Instagram: <a href="https://instagram.com/forestcitysolidarity" rel="noopener">@forestcitysolidarity</a></li>
+          <li>Facebook: <a href="https://facebook.com/forestcitysolidarity" rel="noopener">facebook.com/forestcitysolidarity</a></li>
+          <li>Mailing list: <a href="mailto:fcs-news-subscribe@lists.riseup.net?subject=subscribe">send a blank email to subscribe</a></li>
+        </ul>
+      </section>
+    </div>
+    <script>
+(function(){
+  var p=new URLSearchParams(location.search);
+  var t=p.get('topic'),s=document.getElementById('topic');
+  if(t&&s){for(var i=0;i<s.options.length;i++){if(s.options[i].value===t){s.selectedIndex=i}}}
+  if(p.get('sent')==='1'){var n=document.getElementById('sent-msg');if(n)n.hidden=false}
+  var nx=document.getElementById('next-url');if(nx){nx.value=location.href.split('?')[0]+'?sent=1'}
+})();
+</script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h2>Forest City Solidarity</h2>
+          <p>London, Ontario<br><a href="mailto:forestcitysolidarity@riseup.net">forestcitysolidarity@riseup.net</a></p>
+        </div>
+        <div>
+          <h2>Find us</h2>
+          <ul>
+            <li><a href="https://instagram.com/forestcitysolidarity" rel="noopener">Instagram</a></li>
+            <li><a href="https://facebook.com/forestcitysolidarity" rel="noopener">Facebook</a></li>
+            <li><a href="mailto:fcs-news-subscribe@lists.riseup.net?subject=subscribe">Mailing list</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="constitution.html">Constitution</a></li>
+            <li><a href="join.html">Join us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Campaigns</h2>
+          <ul>
+            <li><a href="mayday.html">May Day 2026</a></li>
+            <li><a href="farhi.html">Fuck Farhi</a></li>
+            <li><a href="https://fcs-qr.vercel.app" rel="noopener">QR code app</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__fine">Built with solidarity. Forest City Solidarity is a volunteer group. We are not a registered charity.</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
